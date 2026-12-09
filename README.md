@@ -14,7 +14,7 @@ Sistema full-stack de visión artificial y movilidad diseñado para detectar mat
 
 <div align="center">
 
-https://github.com/user-attachments/assets/3a3df5b8-50d0-4fbd-8b15-1b28151819c1
+https://github.com/user-attachments/Video de Prueba de APP Movil.mp4
 
 </div>
 
