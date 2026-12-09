@@ -39,7 +39,7 @@ El proyecto implementa una arquitectura Cliente-Servidor de tres capas:
 - **Capa de datos:** base de datos **MySQL** (`appPlacas`).
 
 <div align="center">
-  <img src="Sistema-de-deteccion-de-placas-vehiculares/Diagrama.png" alt="Diagrama de Componentes" width="500" />
+  <img src="/Diagrama.png" alt="Diagrama de Componentes" width="500" />
 </div>
 
 ---
