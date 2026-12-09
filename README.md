@@ -14,7 +14,7 @@ Sistema full-stack de visión artificial y movilidad diseñado para detectar mat
 
 <div align="center">
 
-https://github.com/user-attachments/Video de Prueba de APP Movil.mp4
+[https://github.com/user-attachments/Video de Prueba de APP Movil.mp4](https://github.com/AnaKMLopez/Sistema-de-deteccion-de-placas-vehiculares/blob/main/Video%20de%20Prueba%20de%20APP%20Movil.mp4)
 
 </div>
 
